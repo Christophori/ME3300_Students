@@ -1,0 +1,23 @@
+# Everything course-specific lives in this file. To reuse this repo for another
+# course, copy the repo and edit this file; build.py and the workflow stay as they are.
+
+[site]
+course = "ME 3300"
+title = "ME 3300 Engineering Measurement Systems"
+subtitle = "Interactive lecture demos. Move the sliders; the plots update. Everything runs in your browser, with nothing to install."
+copyright = "Copyright © 2026 Christopher Bitikofer. All rights reserved."
+license_note = "Provided solely for the educational use of students enrolled in ME 3300 at the University of Idaho."
+github_owner = "Christophori"
+github_repo = "ME3300_Students"
+branch = "main"
+
+# One [[notebook]] block per demo, in the order they should appear on the page.
+# file is the marimo notebook in notebooks/; its slides layout (if any) goes in
+# notebooks/layouts/<name>.slides.json. A notebook in notebooks/ that isn't listed
+# here is still published, at the bottom of the page under its file name.
+
+[[notebook]]
+file = "L15_L16_Second_Order_Demo.py"
+title = "Second-order sensors"
+lectures = "L15–L16"
+description = "Step response, overshoot and ringing, the log decrement, frequency response, usable band, seismic accelerometers and the tap test."

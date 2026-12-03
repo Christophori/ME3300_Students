@@ -1,0 +1,2 @@
+marimo==0.26.0
+uv  # used by marimo export --execute
